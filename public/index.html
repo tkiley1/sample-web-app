@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curl Runner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <p class="eyebrow">EC2-ready utility</p>
+        <h1>Curl Runner</h1>
+        <p class="intro">Enter a full website URL and inspect the raw `curl` response directly in the browser.</p>
+
+        <form id="curl-form" class="form">
+          <label for="url">Website URL</label>
+          <div class="row">
+            <input
+              id="url"
+              name="url"
+              type="url"
+              placeholder="https://example.com"
+              required
+            />
+            <button type="submit">Run curl</button>
+          </div>
+        </form>
+
+        <div id="status" class="status" aria-live="polite"></div>
+        <pre id="output" class="output">No request yet.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

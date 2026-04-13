@@ -1,0 +1,10 @@
+{
+  "name": "sample-web-app",
+  "version": "1.0.0",
+  "description": "Simple web app that runs curl against a user-provided URL and displays the result.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
